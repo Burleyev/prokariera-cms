@@ -1,0 +1,44 @@
+{
+  "collectionName": "components_testimonial_testimonials",
+  "info": {
+    "displayName": "testimonials"
+  },
+  "options": {},
+  "attributes": {
+    "testimonials": {
+      "type": "enumeration",
+      "enum": [
+        "testimonial1",
+        "testimonial2",
+        "testimonial3",
+        "testimonial4",
+        "testimonial5",
+        "testimonial6",
+        "testimonial7",
+        "testimonial8",
+        "testimonial9",
+        "testimonial10"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "avatar": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "stars": {
+      "type": "integer"
+    },
+    "comment": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

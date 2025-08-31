@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_leistungen_services",
+  "info": {
+    "displayName": "services"
+  },
+  "options": {},
+  "attributes": {
+    "servicesItem": {
+      "type": "enumeration",
+      "enum": [
+        "servicesItem1",
+        "servicesItem2",
+        "servicesItem3",
+        "servicesItem4",
+        "servicesItem5",
+        "servicesItem6"
+      ]
+    },
+    "servicesTitle": {
+      "type": "string"
+    },
+    "servicesDesc": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}
